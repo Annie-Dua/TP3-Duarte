@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wikipedia SCP</title>
+    <link rel="stylesheet" href="style/styleReg.css">
+</head>
+<body>
+    <header>
+        <h1>SCP Foundation</h1>
+        <h2>Secure, Contain, Protect</h2>
+        <img src="imagenes/logo.png" alt="Logo de la Fundación SCP">
+        <a href="index.html">INICIO</a>
+        
+        <hr>
+    </header>
+    <nav>
+
+    </nav>
+    <main>
+        <form>
+            <label for="usuario">Usuario:</label>
+            <input type="text" id="usuario">
+            <label for="contraseña">Contraseña:</label>
+            <input type="password" id="contraseña">
+            <label for="mail">EMAIL</label>
+            <input type="email" id="mail" required>
+            <label for="fecha">Fecha de Nacimiento</label>
+            <input type="date" id="fecha">
+            <br>
+            <p>SCP fav:</p>
+            <select name="SCP" id="SCP">
+                <option value="096">El ñoquis (096)</option>
+                <option value="173">El mani (173)</option>
+                <option value="106">El viejo (106)</option>
+            </select>
+            <br>
+            <br>
+            <label class="mem" for="vip">VIP</label>
+            <input class="mem" type="radio" name="vip">
+            <label class="mem" for="vip">Gratis</label>
+            <input class="mem" type="radio" name="vip">
+            <br>
+            <label class="mem"for="term">Aceptar Terminos y Condiciones</label>
+            <input class="mem"type="checkbox" id="term" required>
+            <br>
+            <br>
+            <hr>
+            <button type="button" onclick="enviar()">Registrarse</button>          
+        </form>
+    </main>
+    <footer>
+<script src="script.js"></script>
+    </footer>
+</body>
+</html>
